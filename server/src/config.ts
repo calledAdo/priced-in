@@ -13,6 +13,8 @@ const enabledFromEnv = z
 const envSchema = z.object({
   PORT: z.coerce.number().int().min(1).max(65_535).default(8787),
   PUBLIC_ORIGIN: z.string().url().default('http://localhost:5174'),
+  /** Extra comma-separated origins allowed to call /api, or * for any (the packaged glasses app has no fixed origin). */
+  CORS_ORIGINS: z.string().default(''),
   DEMO: booleanFromEnv,
   ANTHROPIC_API_KEY: z.string().default(''),
   CLAUDE_MODEL: z.string().min(1).default('claude-opus-5-5'),
@@ -55,6 +57,7 @@ type SourceConfigKey =
   | 'SEC_CONFIRM_ENABLED'
   | 'BLS_CONFIRM_ENABLED'
 type OptionalConfigKey =
+  | 'CORS_ORIGINS'
   | SourceConfigKey
   | 'AI_BASE_URL'
   | 'AI_API_KEY'

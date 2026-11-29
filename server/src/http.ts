@@ -65,11 +65,13 @@ export function createHttpApp(
   botUsername: () => string | undefined = () => undefined,
 ): Hono {
   const app = new Hono()
-  const allowedOrigins = new Set([appConfig.PUBLIC_ORIGIN, 'http://localhost:5174', 'http://127.0.0.1:5174'])
+  const extraOrigins = (appConfig.CORS_ORIGINS ?? '').split(',').map((o) => o.trim()).filter(Boolean)
+  const anyOrigin = extraOrigins.includes('*')
+  const allowedOrigins = new Set([appConfig.PUBLIC_ORIGIN, 'http://localhost:5174', 'http://127.0.0.1:5174', ...extraOrigins])
   app.use(
     '/api/*',
     cors({
-      origin: (origin) => (allowedOrigins.has(origin) ? origin : ''),
+      origin: (origin) => (anyOrigin || allowedOrigins.has(origin) ? origin : ''),
       allowMethods: ['GET', 'POST', 'OPTIONS'],
     }),
   )
