@@ -105,10 +105,10 @@ In another terminal:
 VITE_SERVER_URL=http://localhost:8787 npm run dev:app
 ```
 
-For a deployed build, set `VITE_SERVER_URL` to the public HTTPS server origin and replace `https://priced-in.example.com` in `app/app.json` with that exact origin before packaging:
+The hosted server runs at `https://pricedin.204-48-27-245.sslip.io`, and `app/app.json` allows that origin. To package against your own server, put its HTTPS origin in the `network` whitelist in `app/app.json`, set `CORS_ORIGINS=*` on the server (the packaged app has no fixed origin), and build:
 
 ```sh
-VITE_SERVER_URL=https://priced-in.example.com npm run pack -w app
+VITE_SERVER_URL=https://pricedin.204-48-27-245.sslip.io npm run pack -w app
 ```
 
 The output is `app/priced-in.ehpk`. The glasses app talks only to the whitelisted Priced In server; it never calls Deepgram, Anthropic, Polymarket, or Telegram directly.
