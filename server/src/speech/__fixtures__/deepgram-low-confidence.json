@@ -1,0 +1,20 @@
+{
+  "type": "Results",
+  "duration": 1.2,
+  "start": 4.0,
+  "is_final": true,
+  "channel": {
+    "alternatives": [{
+      "transcript": "The Fed will cut 50 basis points.",
+      "words": [
+        { "word": "the", "start": 4.0, "end": 4.1, "confidence": 0.99 },
+        { "word": "fed", "start": 4.1, "end": 4.25, "confidence": 0.42 },
+        { "word": "will", "start": 4.25, "end": 4.4, "confidence": 0.98 },
+        { "word": "cut", "start": 4.4, "end": 4.55, "confidence": 0.93 },
+        { "word": "50", "start": 4.55, "end": 4.7, "confidence": 0.31 },
+        { "word": "basis", "start": 4.7, "end": 4.9, "confidence": 0.97 },
+        { "word": "points", "start": 4.9, "end": 5.2, "confidence": 0.98 }
+      ]
+    }]
+  }
+}

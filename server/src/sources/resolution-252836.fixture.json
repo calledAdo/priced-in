@@ -1,0 +1,9 @@
+{
+  "id": "252836",
+  "question": "Taiwan Presidential Election: Will Lai Ching-te win?",
+  "slug": "taiwan-presidential-election-will-lai-ching-te-win",
+  "resolutionSource": "",
+  "description": "The 2024 Taiwanese presidential election is scheduled to take place on January 13, 2024.\n\nThis market will resolve to \"Yes\" if Lai Ching-te (賴清德) wins. Otherwise, this market will resolve to \"No.\"\n\nIf the result of this election isn't known by October 31, 2024, 11:59:59 PM ET, the market will resolve to 50-50.\n\nThe primary resolution source for this market will be official information from Taiwan, however a consensus of credible reporting will also suffice.",
+  "umaResolutionStatus": "resolved",
+  "closed": true
+}

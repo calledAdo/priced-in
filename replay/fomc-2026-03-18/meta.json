@@ -1,0 +1,82 @@
+{
+  "clipId": "fomc-2026-03-18",
+  "label": "FOMC: Powell, Mar 18 2026",
+  "sources": [
+    {
+      "label": "Official Federal Reserve press-conference transcript (PDF)",
+      "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20260318.pdf"
+    },
+    {
+      "label": "Polymarket June 2026 Fed-decision event",
+      "url": "https://gamma-api.polymarket.com/events/101772"
+    },
+    {
+      "label": "Polymarket Fed-cut-by event",
+      "url": "https://gamma-api.polymarket.com/events/106884"
+    },
+    {
+      "label": "Polymarket CLOB price-history API",
+      "url": "https://clob.polymarket.com/prices-history"
+    }
+  ],
+  "eventStartIso": "2026-03-18T18:35:45Z",
+  "markets": [
+    {
+      "marketId": "906975",
+      "question": "Will the Fed increase interest rates by 25 bps after the June 2026 meeting?",
+      "yesTokenId": "54688507565884542490190759171719899637342914252863057837926715255559077706253",
+      "noTokenId": "11860607772349332991076953711276491732463246158502547301609855788223626456599",
+      "rules": "Resolves YES if the upper bound of the target federal funds range rises by 25 bps at the June 2026 meeting.",
+      "resolution": {
+        "decidedBy": "FOMC decision (federalreserve.gov)",
+        "rule": "The resolution source for this market is the FOMC's statement after its meeting scheduled for June 16-17, 2026.",
+        "status": "resolved",
+        "url": "https://polymarket.com/market/will-the-fed-increase-interest-rates-by-25-bps-after-the-june-2026-meeting"
+      },
+      "keywords": ["real GDP", "stronger"],
+      "directionHints": [{ "keyword": "real GDP will rise", "direction": "up" }]
+    },
+    {
+      "marketId": "906974",
+      "question": "Will there be no change in Fed interest rates after the June 2026 meeting?",
+      "yesTokenId": "30767812841387255642892182147223249245545002662653079696958384408588201824258",
+      "noTokenId": "40302938956091099752849867077837976978448552504757012372843872340644441002059",
+      "rules": "Resolves YES if the upper bound of the target federal funds range is unchanged at the June 2026 meeting.",
+      "resolution": {
+        "decidedBy": "FOMC decision (federalreserve.gov)",
+        "rule": "The resolution source for this market is the FOMC's statement after its meeting scheduled for June 16-17, 2026.",
+        "status": "resolved",
+        "url": "https://polymarket.com/market/will-there-be-no-change-in-fed-interest-rates-after-the-june-2026-meeting"
+      },
+      "keywords": ["fewer cuts", "inflation"],
+      "directionHints": [
+        { "keyword": "reduction in goods inflation", "direction": "down" },
+        { "keyword": "look through energy shocks", "direction": "down" },
+        { "keyword": "movement toward fewer cuts", "direction": "up" },
+        { "keyword": "you won’t see the rate cut", "direction": "up" }
+      ]
+    },
+    {
+      "marketId": "906973",
+      "question": "Will the Fed decrease interest rates by 25 bps after the June 2026 meeting?",
+      "yesTokenId": "65193234666628291664907888364936366210889305490897648116746073820519263548476",
+      "noTokenId": "28290293140018107764072370767749010110409017615323596573647425138985988593200",
+      "rules": "Resolves YES if the upper bound of the target federal funds range falls by 25 bps at the June 2026 meeting.",
+      "resolution": {
+        "decidedBy": "FOMC decision (federalreserve.gov)",
+        "rule": "The resolution source for this market is the FOMC's statement after its meeting scheduled for June 16-17, 2026.",
+        "status": "resolved",
+        "url": "https://polymarket.com/market/will-the-fed-decrease-interest-rates-by-25-bps-after-the-june-2026-meeting"
+      },
+      "keywords": ["fewer cuts", "inflation"],
+      "directionHints": [
+        { "keyword": "reduction in goods inflation", "direction": "up" },
+        { "keyword": "look through energy shocks", "direction": "up" },
+        { "keyword": "movement toward fewer cuts", "direction": "down" },
+        { "keyword": "you won’t see the rate cut", "direction": "down" }
+      ]
+    }
+  ],
+  "tapeResolution": "Approximately 1 minute (CLOB fidelity=1); historical spread unavailable, fixed at 1.0 point.",
+  "notes": "Public-domain U.S. government transcript. This re-cut starts about 5 minutes 45 seconds into the 2:30 p.m. ET press conference. Segment timing is estimated at about 150 words per minute. The checked-in tape covers the quote windows. BTC spot 1m klines: https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1m&startTime=1773857100000&endTime=1773860100000&limit=1000"
+}

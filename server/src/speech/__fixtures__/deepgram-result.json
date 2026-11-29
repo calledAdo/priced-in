@@ -1,0 +1,20 @@
+{
+  "type": "Results",
+  "channel_index": [0, 1],
+  "duration": 1.75,
+  "start": 2.25,
+  "is_final": true,
+  "speech_final": true,
+  "channel": {
+    "alternatives": [
+      {
+        "transcript": "We are prepared to cut rates.",
+        "confidence": 0.997,
+        "words": [
+          { "word": "we", "start": 2.25, "end": 2.41, "confidence": 0.99 },
+          { "word": "rates", "start": 3.61, "end": 4.0, "confidence": 0.97 }
+        ]
+      }
+    ]
+  }
+}

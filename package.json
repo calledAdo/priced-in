@@ -1,0 +1,26 @@
+{
+  "name": "priced-in",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "shared",
+    "server",
+    "app"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc -p shared && tsc -p server && tsc -p app --noEmit",
+    "dev:server": "npm run dev -w server",
+    "dev:app": "npm run dev -w app",
+    "verify-call": "tsx tools/verify-call.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  }
+}
